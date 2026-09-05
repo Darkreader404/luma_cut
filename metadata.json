@@ -1,0 +1,11 @@
+{
+  "name": "LumaCut — AI Video & Photo Editor",
+  "description": "Unified pro-grade video and photo editor with multi-track timeline, DaVinci-style color grading, keyframe motion, chroma key, AI masking, and batch export.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
